@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use CBFKit in your research, please cite the paper below."
+title: "CBFKit: A Control Barrier Function Toolbox for Robotics Applications"
+type: software
+abstract: "JAX toolbox for safe robotics control: Control Barrier Function (CBF) safety filters, MPPI planning, and a drop-in safe-RL layer."
+authors: &authors
+  - given-names: Mitchell
+    family-names: Black
+  - given-names: Georgios
+    family-names: Fainekos
+  - given-names: Bardh
+    family-names: Hoxha
+    orcid: "https://orcid.org/0000-0001-6255-7566"
+  - given-names: Hideki
+    family-names: Okamoto
+  - given-names: Danil
+    family-names: Prokhorov
+repository-code: "https://github.com/bardhh/cbfkit"
+license: BSD-3-Clause
+keywords:
+  - control barrier functions
+  - safe control
+  - safe reinforcement learning
+  - robotics
+  - model predictive path integral control
+  - JAX
+preferred-citation:
+  type: conference-paper
+  title: "CBFKit: A Control Barrier Function Toolbox for Robotics Applications"
+  authors: *authors
+  collection-title: "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  conference:
+    name: "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  year: 2024
+  start: 12428
+  end: 12434
+  doi: 10.1109/IROS58592.2024.10801431
+  identifiers:
+    - type: other
+      value: "arXiv:2404.07158"
+      description: "arXiv preprint"

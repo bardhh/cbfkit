@@ -13,6 +13,8 @@ keep the state inside the safe set of the barrier you supply (see
 constraints come from automatic differentiation, the filter JIT-compiles for the control loop,
 and a modular simulator lets you test the closed loop.
 
+Using CBFKit in research? Please [cite the IROS 2024 paper](#citing-cbfkit).
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/bardhh/cbfkit/main/media/showcase/warehouse-safety.gif" width="100%" alt="ANYmal-C warehouse delivery in Isaac Lab: the unfiltered walking policy contacts a crossing cart; with CBFKit's batched safety filter the robot adjusts and reaches the goal">
 </p>
@@ -479,16 +481,19 @@ from `src/cbfkit/VERSION`.
 
 ## Citing CBFKit
 
-If you use CBFKit in your research, please cite the [paper](https://arxiv.org/abs/2404.07158):
+If you use CBFKit in your research, please cite the IROS 2024 paper
+([DOI](https://doi.org/10.1109/IROS58592.2024.10801431), [arXiv](https://arxiv.org/abs/2404.07158)):
 
 ```bibtex
-@misc{black2024cbfkit,
-  title={CBFKIT: A Control Barrier Function Toolbox for Robotics Applications},
-  author={Mitchell Black and Georgios Fainekos and Bardh Hoxha and Hideki Okamoto and Danil Prokhorov},
+@inproceedings{black2024cbfkit,
+  title={{CBFKit}: A Control Barrier Function Toolbox for Robotics Applications},
+  author={Black, Mitchell and Fainekos, Georgios and Hoxha, Bardh and Okamoto, Hideki and Prokhorov, Danil},
+  booktitle={2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages={12428--12434},
   year={2024},
+  doi={10.1109/IROS58592.2024.10801431},
   eprint={2404.07158},
-  archivePrefix={arXiv},
-  primaryClass={cs.RO}
+  archivePrefix={arXiv}
 }
 ```
 
